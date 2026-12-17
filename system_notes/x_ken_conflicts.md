@@ -58,7 +58,7 @@ Options: (a) 14+–17 at any vulnerability; (b) 14+–17 NV, 15–17 Vul.
 By precedence: (a). Also needed: which seats does the card's two-line split
 refer to, if any?
 
-Resolution:
+Resolution: (a)
 
 ## C02 — 1m–2NT and 1m–3NT ranges
 
@@ -71,7 +71,7 @@ Options: (a) 2NT = 12–14 or 18–19, 3NT = 15–17 (reads the card literally);
 (b) 2NT = 12/13–15 or 18–19, 3NT = 16–17 (the notes).
 By precedence: (a). Either way: may 2NT contain a 4-card major?
 
-Resolution:
+Resolution: (b) and yes, 2NT may contain a 4-card major.  See Wolpert's notes to confirm.  We are using his system
 
 ## C03 — 2♣ opening: responses, Kokish
 
@@ -84,7 +84,7 @@ Resolution:
 These look compatible (2♦ = GF waiting, 2♥ = bust). To confirm: (i) that
 reading; (ii) is Kokish on with Ken? If it is, 2♣–2♦–2♥ is artificial.
 
-Resolution:
+Resolution: (i) confirmed; (ii) no Kokish with Ken
 
 ## C04 — Responses to our 3♣ preempt
 
@@ -102,7 +102,7 @@ Options: (a) full Berkowitz structure over 3♣ (3♦ relay, 4♦ keycard);
 By precedence: (a). Also: is 4♣ keycard over 3♦/3♥/3♠ still on, given it left
 the card?
 
-Resolution:
+Resolution: (a) and yes, 4C is PCG and is on
 
 ## C05 — Advancing our overcall: transfers or not
 
@@ -129,7 +129,7 @@ Options: (a) plain DOPI (X = 0/3, P = 1/4, next steps = 2 without / 2 with);
 Also: what applies when they interfere above 5 of our suit (DEPO is not
 ticked)?
 
-Resolution:
+Resolution: (a)
 
 ## C07 — Runouts after 1NT is doubled
 
@@ -145,7 +145,7 @@ Resolution:
 style; (b) GW / full DONT. Also: does the same method apply when our 1NT
 *opening* is doubled for penalty, or is that "systems on" as the card says?
 
-Resolution:
+Resolution:  We are using JS style if opponents open a major, otherwise GW style
 
 ## C08 — Drury variant
 
@@ -158,7 +158,7 @@ Resolution:
 Options: (a) the Bidding note as written is "Extended Reverse Drury";
 (b) something else. If (a), I will tick it as Reverse in the notes.
 
-Resolution:
+Resolution: (a)
 
 ## C09 — Inverted minors: opener's rebids after 1m–2m
 
@@ -172,7 +172,7 @@ Options: (a) stoppers up the line; (b) the Old System Notes structure.
 By precedence: (a). Also to confirm: 1m–2m is 11+ with 5+ support, forcing to
 3m, and off in competition and by a passed hand.
 
-Resolution:
+Resolution: (a); we are playing Gavin's system
 
 ## C10 — 1m–(X): meaning of 2NT and 3m
 
@@ -185,7 +185,7 @@ The card and the notes have 2NT and 3m the other way round.
 Options: (a) card: 2NT = mixed, 3m = weak; (b) notes: 2NT = weak, 3m = mixed.
 By precedence: (a).
 
-Resolution:
+Resolution: UNRESOLVED -- I need to discuss with Ken
 
 ## C11 — 2-Way NMF / XYZ in competition
 
@@ -198,7 +198,7 @@ Options: (a) on whenever 2♣ is still available; (b) on only after a double.
 By precedence: (a). Ken.docx also asks, unanswered: after 1♦–1♥–1♠, what are
 2♣ and 2♦ (XYZ)?
 
-Resolution:
+Resolution: (a)
 
 ## C12 — Jacoby 2NT: opener's 3NT rebid
 
@@ -211,7 +211,7 @@ Options for 3NT: (a) 18–19 balanced; (b) 17+ with no shortness.
 Also needed: the rest of opener's rebids (3♣/3♦/3♥ = shortness? 4x = second
 suit?).
 
-Resolution:
+Resolution: (a); and yes, 3♣/3♦/3♥ = shortness; 4x = second suit
 
 ## C13 — 2NT–3♠
 
@@ -223,7 +223,7 @@ Resolution:
 Options: (a) both minors, at least 5–5; (b) both minors, 5–4 allowed;
 (c) one or both minors via the 3NT relay.
 
-Resolution:
+Resolution: (a)
 
 ## C14 — 1♦–3♣ range
 
@@ -232,7 +232,7 @@ Resolution:
 
 By precedence: 8–12. If so, are all of opener's rebids still game forcing?
 
-Resolution:
+Resolution: 8-12 and yes, all of opener's rebids are still game forcing
 
 ## C15 — Small range differences
 
@@ -246,7 +246,7 @@ Each is card versus Bidding notes; I will use the card unless told otherwise.
 | 1-level overcall | 6–18 HCP | 7–17 |
 | 1♥–2♠ | weak | GF with great spades (file names no partner) |
 
-Resolution:
+Resolution: Use the card
 
 ## C16 — "3♣ is negative after 2NT"
 
@@ -254,7 +254,7 @@ Ken.docx has this line with no auction. The card plays 3♣ over a 2NT opening
 as Stayman, and 2NT over a weak two as Ogust, where 3♣ is the weakest reply.
 Which auction is meant? (My guess: the Ogust reply, or 2♣–2♦–2NT.)
 
-Resolution:
+Resolution: That refers to a transfer to Diamonds;  1NT - 2NT - 3C is negative
 
 ## C17 — Card checkboxes to confirm
 
@@ -273,7 +273,9 @@ The PDF does not make clear which box belongs to which label. Please confirm:
 9. Opening 3-/4-level preempts: Sound (Ken.docx) or Light (where the tick
    appears)?
 
-Resolution:
+Resolution: (1) our jump overcalls are wide ranging.  5-12 HCP is correct;
+(2) mixed raise; (3) mixed raise; (4) Weak; (5) Semi-forcing; (6) both are forcing;
+(7) yes, 2NT is Ogust over both; (8) Through 4H; (9) Sound
 
 ## C18 — 1m–2♥ (resolved)
 
