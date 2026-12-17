@@ -27,24 +27,28 @@ call, `X` = double, `XX` = redouble, `NV`/`Vul` = not vulnerable/vulnerable,
 
 | ID | Topic | Status |
 |---|---|---|
-| C01 | 1NT opening range | Open |
-| C02 | 1m–2NT and 1m–3NT ranges | Open |
-| C03 | 2♣ opening: responses, Kokish | Open |
-| C04 | Responses to our 3♣ preempt | Open |
+| C01 | 1NT opening range | Resolved |
+| C02 | 1m–2NT and 1m–3NT ranges | Resolved |
+| C03 | 2♣ opening: responses, Kokish | Resolved |
+| C04 | Responses to our 3♣ preempt | Resolved |
 | C05 | Advancing our overcall: transfers or not | Open |
-| C06 | Interference over our keycard ask | Open |
-| C07 | Runouts after 1NT is doubled | Open |
-| C08 | Drury variant | Open |
-| C09 | Inverted minors: opener's rebids | Open |
+| C06 | Interference over our keycard ask | Resolved |
+| C07 | Runouts after 1NT is doubled | Resolved |
+| C08 | Drury variant | Resolved |
+| C09 | Inverted minors: opener's rebids | Resolved |
 | C10 | 1m–(X): meaning of 2NT and 3m | Open |
-| C11 | 2-Way NMF / XYZ in competition | Open |
-| C12 | Jacoby 2NT: opener's 3NT rebid | Open |
-| C13 | 2NT–3♠ | Open |
-| C14 | 1♦–3♣ range | Open |
-| C15 | Small range differences | Open |
-| C16 | "3♣ is negative after 2NT" | Open |
-| C17 | Card checkboxes to confirm | Open |
+| C11 | 2-Way NMF / XYZ in competition | Resolved |
+| C12 | Jacoby 2NT: opener's 3NT rebid | Resolved |
+| C13 | 2NT–3♠ | Resolved |
+| C14 | 1♦–3♣ range | Resolved |
+| C15 | Small range differences | Resolved |
+| C16 | "3♣ is negative after 2NT" | Resolved |
+| C17 | Card checkboxes to confirm | Resolved |
 | C18 | 1m–2♥ | Resolved |
+| C19 | Gerber over 1NT | Open |
+| C20 | Reverse Baze: shortness replies | Open |
+| C21 | Transfer Lebensohl: slow 3♠ after (2♥) | Open |
+| C22 | 3♣ over 1NT: meaning of opener's 3♦ | Open |
 
 ---
 
@@ -283,3 +287,60 @@ Card: 1m–2♥ = 11–12 balanced invite. The only contrary line was in the bot
 list of Ken.docx, which X said to ignore (Q4, 2026-12-16).
 
 Resolution: card stands — 1m–2♥ = 11–12 balanced, no 4-card major.
+
+## C19 — Gerber over 1NT
+
+- Card: Gerber ticked; "Gerber over 1/2NT".
+- Bidding/1NT Opening – Slam Bidding: "get rid of gerber".
+
+Options: (a) 1NT–4♣ is Gerber; (b) no Gerber, and 4♣ is free for something
+else.
+By precedence: (a).
+
+Resolution:
+
+## C20 — Reverse Baze: shortness replies
+
+After 1NT–2♣–2♠–3♥ (spade fit with shortness) and opener's 3♠ ask:
+
+- Card: "Reverse Baze", no detail.
+- Bidding/Baze (Todd): 3NT = some void, with 4♣ asking which;
+  4♣/4♦/4♥ = singleton ♣/♦/♥.
+- Wolpert, Slam Bidding after 1NT: 3NT/4♣/4♦ = short ♣/♦/♥, with no
+  distinction between a singleton and a void.
+- Bidding/1NT Opening – Slam Bidding: "no Baze over 1NT" (overruled by the
+  card).
+
+The two versions agree after 1NT–2♣–2♥–3♠. Options: (a) Todd; (b) Wolpert.
+By precedence: (a), because Todd ranks first for his own conventions (Q13).
+
+Resolution:
+
+## C21 — Transfer Lebensohl: slow 3♠ after (2♥)
+
+After 1NT–(2♥)–2NT–(P)–3♣–(P)–3♠:
+
+- Card: "T-Leb", "fast denies".
+- Bidding/Transfer Leb: five spades, invitational, with a heart stopper. The
+  direct 3♦ transfer then denies a stopper.
+- Wolpert, Transfer Lebensohl: clubs and four spades, game forcing. The direct
+  3♦ transfer says nothing about a stopper.
+
+Options: (a) our note; (b) Wolpert.
+By precedence: (a). Also: should the same treatment apply after (2♦), where
+our note is silent and the draft uses Wolpert?
+
+Resolution:
+
+## C22 — 3♣ over 1NT: meaning of opener's 3♦
+
+- Card: 3♣ "asks for 5-card M".
+- Bidding/1NT Opening, and Wolpert: 3♦ = no five-card major, nothing more.
+- Bidding/Puppet Stayman: "All puppet auctions are the same": 3♦ = one or two
+  four-card majors; 3NT = no four- or five-card major.
+
+Options: (a) 3♦ = no five-card major; (b) the same replies as over 2NT.
+Precedence does not separate the two Bidding notes. The draft uses (a), since
+Wolpert supports it.
+
+Resolution:

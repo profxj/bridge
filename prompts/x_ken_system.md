@@ -31,7 +31,69 @@ Q&A/Init section.  Please review my answers and add any additional comments or q
 Do not work on the system notes yet.
 Use Fable.  Log your work in the Logs section.
 
+### First step
+
+1. Ok, I have taken a pass on the conflicts. Read the Resolutions.
+Please also read my responses to your second round of questions in the Q&A/Init section.
+Then proceed to generate the first section of the system notes.
+If you have any additional questions or comments, put them in the Q&A/First step section.
+Use Opus 5.5.  Log your work in the Logs section.
+
 ## Q&A
+
+### First pass
+
+*(Claude Opus 5.5, 2026-12-16, "First step" Prompt 1. Reply inline under each
+**Q**, or on the `Resolution:` lines for the C-items.)*
+
+**What to review**
+
+- `system_notes/02_1nt_opening.md`: the first section, the 1NT opening, as
+  agreed in Q18. It keeps its number from the outline.
+- `system_notes/README.md`: index, notation, status tags, point-count
+  definitions.
+
+**Comments on your resolutions**
+
+- Sixteen of C01–C18 are now marked Resolved. **C10** is waiting for Ken.
+  **C05** (transfer advances of our overcalls) has no resolution, so I left it
+  Open.
+- **C02:** Wolpert's minor-suit handout confirms it: 2NT is a game-forcing
+  balanced 12–15 or 18–19 and may have a four-card major.
+- **The card now disagrees with some resolutions.** You may want to update it:
+  1m–3NT (card 15–17, C02 says 16–17), preempts (card Light, C17 says Sound),
+  and Drury (tick Reverse, C08).
+- **C07:** I read "otherwise GW style" as covering a penalty double of our own
+  1NT opening, so DONT runouts replace "systems on" there. Systems stay on
+  over conventional doubles. This is Q22.
+
+**New source conflicts**, added to `x_ken_conflicts.md`: **C19** Gerber,
+**C20** Reverse Baze replies, **C21** slow 3♠ in Transfer Lebensohl, **C22**
+opener's 3♦ after 1NT–3♣.
+
+**Questions**
+
+**Q19. Format.** Does this layout work for you and Ken: level of detail,
+status and source on every row, number of examples? I'll use it for the other
+sections, so now is the time to change it.
+
+**Q20. 1NT or Flannery?** With 4-5-2-2 and 14+ to 15 HCP, both openings fit.
+Which takes priority?
+
+**Q21. After a transfer and 4NT**, opener accepts by bidding at the five
+level. Is that bid natural, or a keycard reply agreeing the major (Wolpert)?
+
+**Q22. Penalty double of our 1NT opening.** Is my reading of C07 right?
+
+**Q23. Super-accepts.** Does 1NT–2♦–3♥ show any hand with four-card support,
+or only a maximum? Neither the card nor your notes mention super-accepts.
+
+**Q24. Small gaps.** Section 2.12, items 7 and 9–12, lists auctions that no
+source defines. Do you want agreements for them, or should I mark them "no
+agreement"?
+
+**Q25. Next section.** I suggest major-suit openings (section 4): well
+documented, and C08 and C12 are settled. Agree?
 
 ### Init
 
@@ -337,3 +399,21 @@ it). Agree, or prefer another?
   definitions, defences scope, review loop, first sample section).
 - No system notes written, as instructed. Wolpert/Todd/Slamming handouts
   still unread.
+
+### 2026-12-16 — First step, Prompt 1, Claude Opus 5.5
+
+- Read the resolutions in `system_notes/x_ken_conflicts.md` and the answers to
+  Q10–Q18.
+- Read for this section: `Bidding/HandEvaluation.pdf`; Wolpert's NT Response
+  Structure, Slam Bidding after 1NT, Transfer Lebensohl, Dealing with NT
+  Interference, More NT Interference, and the Transfer Lebensohl practice
+  hands; Todd's Baze notes; `Four-way transfers.pdf`. Searched Wolpert's Minor
+  Suit Structure to confirm C02, and the slam summary for its 1NT entries.
+- Wrote `system_notes/02_1nt_opening.md` (draft 1) and
+  `system_notes/README.md`.
+- Updated `system_notes/x_ken_conflicts.md`: status column now matches the
+  resolutions (C05 and C10 still Open); added C19–C22.
+- Checked by script: example hands have 13 cards with no duplicates and
+  opener's are in range; table columns and section links are consistent. The
+  bidding content itself needs your and Ken's review.
+- Posted comments and Q19–Q25 in Q&A/First pass. Nothing committed.
